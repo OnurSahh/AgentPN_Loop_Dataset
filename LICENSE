@@ -1,0 +1,19 @@
+AgentPN-Loop Dataset v1.0.0
+
+The synthetic episodes, hidden ground truth, schemas, scoring specification,
+scripts, and documentation in this repository are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You should have received a copy of the license along with this work. If not,
+see <https://creativecommons.org/licenses/by/4.0/>.
+
+Attribution requirement: cite "AgentPN-Loop Dataset" and, where anchor
+realism is discussed, the upstream real-data sources documented in
+data/provenance/real_data_sources.json.
+
+Upstream data notice: this benchmark redistributes NO raw rows from any
+external dataset. The aggregate features in
+data/provenance/processed_anchors.json are derived from public sources whose
+licenses (PDDL, CC BY 4.0, U.S./NYC/Melbourne government open-data terms)
+permit such derivative use; per-source terms are documented in
+data/provenance/license_audit.md.

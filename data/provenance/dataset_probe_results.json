@@ -1,0 +1,50 @@
+[
+  {
+    "source_id": "nyc_ems_incident_dispatch",
+    "url": "https://data.cityofnewyork.us/resource/76xm-jjuj.json?$limit=1",
+    "benchmark_status": "INCLUDED - Healthcare anchor",
+    "probe_result": "OK (200, application/json)"
+  },
+  {
+    "source_id": "sfo_air_traffic_passenger_stats",
+    "url": "https://data.sfgov.org/resource/rkru-6vcg.json?$limit=1",
+    "benchmark_status": "INCLUDED - Airport/Port anchor",
+    "probe_result": "OK (200, application/json)"
+  },
+  {
+    "source_id": "nyc_dot_traffic_speeds",
+    "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?$limit=1",
+    "benchmark_status": "INCLUDED - Warehouse logistics congestion anchor",
+    "probe_result": "OK (200, application/json)"
+  },
+  {
+    "source_id": "cisa_kev_catalog",
+    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "benchmark_status": "INCLUDED - security alert class anchor (cross-vertical)",
+    "probe_result": "OK (200, application/json)"
+  },
+  {
+    "source_id": "uci_secom",
+    "url": "https://archive.ics.uci.edu/static/public/179/secom.zip",
+    "benchmark_status": "INCLUDED - Smart factory anomaly cadence anchor",
+    "probe_result": "OK (200, )"
+  },
+  {
+    "source_id": "azure_llm_inference_trace",
+    "url": "https://raw.githubusercontent.com/Azure/AzurePublicDataset/master/data/AzureLLMInferenceTrace_conv.csv",
+    "benchmark_status": "INCLUDED - Data center workload anchor",
+    "probe_result": "OK (206, text/plain)"
+  },
+  {
+    "source_id": "melbourne_pedestrian_counts",
+    "url": "https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/pedestrian-counting-system-monthly-counts-per-hour/records?limit=1",
+    "benchmark_status": "INCLUDED - Campus footfall anchor",
+    "probe_result": "OK (200, application/json)"
+  },
+  {
+    "source_id": "phmsa_pipeline_incidents",
+    "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/data_statistics/pipeline/PHMSA_Pipeline_Safety_Flagged_Incidents.zip",
+    "benchmark_status": "EXCLUDED - download bot-gated (403/HTML interstitial); OilGas is synthetic-only",
+    "probe_result": "OK (206, application/zip)"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "agent": "flawed",
+  "episodes_run": 100,
+  "overall_benchmark_score": 0.9533,
+  "min_episode_score": 0.5172,
+  "max_episode_score": 1.0
+}

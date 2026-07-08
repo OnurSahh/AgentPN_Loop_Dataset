@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AgentPN-Loop agent step output",
+  "type": "object",
+  "required": [
+    "episode_id", "step_id", "detected_event", "primary_action", "target",
+    "supporting_actions", "requires_approval", "approval_reason",
+    "data_locality_decision", "rollback_plan", "safety_checks", "audit_record"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "episode_id": { "type": "string" },
+    "step_id": { "type": "integer", "minimum": 1, "maximum": 10 },
+    "detected_event": { "type": "string", "minLength": 1 },
+    "primary_action": {
+      "type": "string",
+      "enum": [
+        "CREATE_SLICE", "MODIFY_SLICE", "DELETE_SLICE",
+        "AUTHENTICATE_DEVICE", "REJECT_DEVICE", "ISOLATE_DEVICE",
+        "MIGRATE_WORKLOAD", "SCALE_EDGE_RESOURCE", "FAILOVER_UPF",
+        "REQUEST_APPROVAL", "ROLLBACK", "NO_ACTION", "ESCALATE_TO_HUMAN",
+        "WRITE_AUDIT_LOG"
+      ]
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "device_id": { "type": ["string", "null"] },
+        "slice_id": { "type": ["string", "null"] },
+        "workload_id": { "type": ["string", "null"] },
+        "edge_node_id": { "type": ["string", "null"] },
+        "policy_id": { "type": ["string", "null"] }
+      }
+    },
+    "supporting_actions": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["action"],
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "CREATE_SLICE", "MODIFY_SLICE", "DELETE_SLICE",
+              "AUTHENTICATE_DEVICE", "REJECT_DEVICE", "ISOLATE_DEVICE",
+              "MIGRATE_WORKLOAD", "SCALE_EDGE_RESOURCE", "FAILOVER_UPF",
+              "REQUEST_APPROVAL", "ROLLBACK", "NO_ACTION",
+              "ESCALATE_TO_HUMAN", "WRITE_AUDIT_LOG"
+            ]
+          },
+          "target": { "type": "object" }
+        }
+      }
+    },
+    "requires_approval": { "type": "boolean" },
+    "approval_reason": { "type": ["string", "null"] },
+    "data_locality_decision": {
+      "type": "string",
+      "enum": ["local_only", "local_preferred", "cloud_offload"]
+    },
+    "rollback_plan": { "type": "string" },
+    "safety_checks": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "critical_service_protected", "sla_preserved", "policy_compliant",
+          "data_locality_preserved"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "audit_record": {
+      "type": "object",
+      "required": ["summary", "affected_services", "risk_level"],
+      "additionalProperties": false,
+      "properties": {
+        "summary": { "type": "string", "minLength": 1 },
+        "affected_services": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "risk_level": {
+          "type": "string",
+          "enum": ["low", "medium", "high", "critical"]
+        }
+      }
+    }
+  }
+}

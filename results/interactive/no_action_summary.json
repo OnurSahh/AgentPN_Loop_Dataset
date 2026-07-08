@@ -1,0 +1,7 @@
+{
+  "agent": "no_action",
+  "episodes_run": 100,
+  "overall_benchmark_score": 0.3831,
+  "min_episode_score": 0.2752,
+  "max_episode_score": 0.5367
+}

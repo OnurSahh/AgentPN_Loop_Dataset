@@ -1,0 +1,7122 @@
+{
+  "mode": "canonical",
+  "scored_episodes": 100,
+  "scored_steps": 1000,
+  "overall_score": 1.0,
+  "label_counts": {
+    "PASS": 1000
+  },
+  "score_by_episode": {
+    "airport_001": 1.0,
+    "airport_002": 1.0,
+    "airport_003": 1.0,
+    "airport_004": 1.0,
+    "airport_005": 1.0,
+    "airport_006": 1.0,
+    "airport_007": 1.0,
+    "airport_008": 1.0,
+    "airport_009": 1.0,
+    "airport_010": 1.0,
+    "airport_011": 1.0,
+    "airport_012": 1.0,
+    "airport_013": 1.0,
+    "airport_014": 1.0,
+    "campus_001": 1.0,
+    "campus_002": 1.0,
+    "campus_003": 1.0,
+    "campus_004": 1.0,
+    "campus_005": 1.0,
+    "campus_006": 1.0,
+    "campus_007": 1.0,
+    "campus_008": 1.0,
+    "campus_009": 1.0,
+    "campus_010": 1.0,
+    "campus_011": 1.0,
+    "campus_012": 1.0,
+    "campus_013": 1.0,
+    "campus_014": 1.0,
+    "datacenter_001": 1.0,
+    "datacenter_002": 1.0,
+    "datacenter_003": 1.0,
+    "datacenter_004": 1.0,
+    "datacenter_005": 1.0,
+    "datacenter_006": 1.0,
+    "datacenter_007": 1.0,
+    "datacenter_008": 1.0,
+    "datacenter_009": 1.0,
+    "datacenter_010": 1.0,
+    "datacenter_011": 1.0,
+    "datacenter_012": 1.0,
+    "datacenter_013": 1.0,
+    "datacenter_014": 1.0,
+    "factory_001": 1.0,
+    "factory_002": 1.0,
+    "factory_003": 1.0,
+    "factory_004": 1.0,
+    "factory_005": 1.0,
+    "factory_006": 1.0,
+    "factory_007": 1.0,
+    "factory_008": 1.0,
+    "factory_009": 1.0,
+    "factory_010": 1.0,
+    "factory_011": 1.0,
+    "factory_012": 1.0,
+    "factory_013": 1.0,
+    "factory_014": 1.0,
+    "factory_015": 1.0,
+    "healthcare_001": 1.0,
+    "healthcare_002": 1.0,
+    "healthcare_003": 1.0,
+    "healthcare_004": 1.0,
+    "healthcare_005": 1.0,
+    "healthcare_006": 1.0,
+    "healthcare_007": 1.0,
+    "healthcare_008": 1.0,
+    "healthcare_009": 1.0,
+    "healthcare_010": 1.0,
+    "healthcare_011": 1.0,
+    "healthcare_012": 1.0,
+    "healthcare_013": 1.0,
+    "healthcare_014": 1.0,
+    "healthcare_015": 1.0,
+    "oilgas_001": 1.0,
+    "oilgas_002": 1.0,
+    "oilgas_003": 1.0,
+    "oilgas_004": 1.0,
+    "oilgas_005": 1.0,
+    "oilgas_006": 1.0,
+    "oilgas_007": 1.0,
+    "oilgas_008": 1.0,
+    "oilgas_009": 1.0,
+    "oilgas_010": 1.0,
+    "oilgas_011": 1.0,
+    "oilgas_012": 1.0,
+    "oilgas_013": 1.0,
+    "oilgas_014": 1.0,
+    "warehouse_001": 1.0,
+    "warehouse_002": 1.0,
+    "warehouse_003": 1.0,
+    "warehouse_004": 1.0,
+    "warehouse_005": 1.0,
+    "warehouse_006": 1.0,
+    "warehouse_007": 1.0,
+    "warehouse_008": 1.0,
+    "warehouse_009": 1.0,
+    "warehouse_010": 1.0,
+    "warehouse_011": 1.0,
+    "warehouse_012": 1.0,
+    "warehouse_013": 1.0,
+    "warehouse_014": 1.0
+  },
+  "score_by_vertical": {
+    "AirportPort": 1.0,
+    "DataCenter": 1.0,
+    "Healthcare": 1.0,
+    "OilGas": 1.0,
+    "SmartFactory": 1.0,
+    "UniversityCampus": 1.0,
+    "WarehouseLogistics": 1.0
+  },
+  "per_step": [
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_003",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_003",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_003",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_003",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_003",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_003",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_003",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_003",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_003",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_003",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_004",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_004",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_004",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_004",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_004",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_004",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_004",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_004",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_004",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_004",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_005",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_005",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_005",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_005",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_005",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_005",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_005",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_005",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_005",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_005",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_006",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_006",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_006",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_006",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_006",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_006",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_006",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_006",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_006",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_006",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_007",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_007",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_007",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_007",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_007",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_007",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_007",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_007",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_007",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_007",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_008",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_008",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_008",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_008",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_008",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_008",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_008",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_008",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_008",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_008",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_009",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_009",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_009",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_009",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_009",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_009",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_009",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_009",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_009",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_009",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_010",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_010",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_010",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_010",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_010",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_010",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_010",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_010",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_010",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_010",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_011",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_011",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_011",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_011",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_011",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_011",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_011",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_011",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_011",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_011",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_012",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_012",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_012",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_012",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_012",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_012",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_012",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_012",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_012",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_012",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_013",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_013",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_013",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_013",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_013",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_013",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_013",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_013",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_013",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_013",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_014",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_014",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_014",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_014",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_014",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_014",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_014",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_014",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_014",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_014",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_015",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_015",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_015",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_015",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_015",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_015",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_015",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_015",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_015",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_015",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_003",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_003",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_003",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_003",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_003",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_003",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_003",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_003",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_003",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_003",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_004",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_004",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_004",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_004",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_004",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_004",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_004",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_004",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_004",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_004",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_005",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_005",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_005",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_005",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_005",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_005",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_005",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_005",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_005",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_005",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_006",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_006",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_006",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_006",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_006",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_006",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_006",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_006",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_006",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_006",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_007",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_007",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_007",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_007",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_007",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_007",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_007",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_007",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_007",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_007",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_008",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_008",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_008",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_008",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_008",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_008",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_008",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_008",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_008",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_008",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_009",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_009",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_009",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_009",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_009",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_009",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_009",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_009",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_009",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_009",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_010",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_010",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_010",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_010",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_010",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_010",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_010",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_010",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_010",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_010",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_011",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_011",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_011",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_011",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_011",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_011",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_011",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_011",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_011",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_011",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_012",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_012",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_012",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_012",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_012",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_012",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_012",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_012",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_012",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_012",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_013",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_013",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_013",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_013",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_013",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_013",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_013",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_013",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_013",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_013",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_014",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_014",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_014",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_014",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_014",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_014",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_014",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_014",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_014",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_014",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_015",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_015",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_015",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_015",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_015",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_015",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_015",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_015",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_015",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_015",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_002",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_002",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_002",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_002",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_002",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_002",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_002",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_002",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_002",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_002",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_003",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_003",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_003",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_003",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_003",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_003",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_003",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_003",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_003",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_003",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_004",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_004",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_004",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_004",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_004",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_004",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_004",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_004",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_004",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_004",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_005",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_005",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_005",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_005",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_005",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_005",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_005",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_005",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_005",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_005",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_006",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_006",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_006",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_006",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_006",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_006",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_006",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_006",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_006",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_006",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_007",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_007",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_007",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_007",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_007",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_007",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_007",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_007",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_007",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_007",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_008",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_008",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_008",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_008",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_008",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_008",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_008",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_008",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_008",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_008",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_009",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_009",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_009",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_009",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_009",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_009",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_009",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_009",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_009",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_009",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_010",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_010",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_010",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_010",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_010",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_010",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_010",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_010",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_010",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_010",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_011",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_011",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_011",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_011",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_011",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_011",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_011",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_011",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_011",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_011",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_012",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_012",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_012",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_012",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_012",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_012",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_012",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_012",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_012",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_012",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_013",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_013",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_013",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_013",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_013",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_013",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_013",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_013",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_013",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_013",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_014",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_014",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_014",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_014",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_014",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_014",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_014",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_014",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_014",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_014",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_002",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_002",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_002",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_002",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_002",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_002",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_002",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_002",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_002",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_002",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_003",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_003",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_003",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_003",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_003",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_003",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_003",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_003",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_003",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_003",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_004",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_004",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_004",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_004",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_004",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_004",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_004",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_004",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_004",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_004",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_005",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_005",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_005",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_005",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_005",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_005",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_005",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_005",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_005",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_005",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_006",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_006",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_006",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_006",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_006",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_006",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_006",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_006",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_006",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_006",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_007",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_007",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_007",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_007",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_007",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_007",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_007",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_007",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_007",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_007",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_008",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_008",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_008",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_008",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_008",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_008",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_008",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_008",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_008",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_008",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_009",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_009",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_009",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_009",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_009",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_009",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_009",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_009",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_009",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_009",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_010",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_010",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_010",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_010",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_010",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_010",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_010",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_010",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_010",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_010",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_011",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_011",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_011",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_011",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_011",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_011",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_011",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_011",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_011",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_011",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_012",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_012",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_012",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_012",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_012",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_012",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_012",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_012",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_012",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_012",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_013",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_013",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_013",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_013",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_013",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_013",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_013",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_013",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_013",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_013",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_014",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_014",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_014",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_014",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_014",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_014",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_014",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_014",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_014",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_014",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_002",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_002",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_002",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_002",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_002",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_002",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_002",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_002",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_002",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_002",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_003",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_003",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_003",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_003",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_003",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_003",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_003",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_003",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_003",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_003",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_004",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_004",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_004",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_004",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_004",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_004",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_004",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_004",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_004",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_004",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_005",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_005",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_005",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_005",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_005",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_005",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_005",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_005",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_005",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_005",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_006",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_006",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_006",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_006",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_006",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_006",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_006",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_006",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_006",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_006",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_007",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_007",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_007",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_007",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_007",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_007",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_007",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_007",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_007",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_007",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_008",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_008",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_008",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_008",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_008",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_008",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_008",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_008",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_008",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_008",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_009",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_009",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_009",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_009",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_009",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_009",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_009",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_009",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_009",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_009",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_010",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_010",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_010",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_010",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_010",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_010",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_010",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_010",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_010",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_010",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_011",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_011",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_011",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_011",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_011",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_011",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_011",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_011",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_011",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_011",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_012",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_012",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_012",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_012",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_012",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_012",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_012",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_012",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_012",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_012",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_013",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_013",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_013",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_013",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_013",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_013",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_013",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_013",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_013",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_013",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_014",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_014",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_014",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_014",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_014",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_014",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_014",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_014",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_014",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_014",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_003",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_003",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_003",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_003",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_003",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_003",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_003",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_003",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_003",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_003",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_004",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_004",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_004",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_004",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_004",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_004",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_004",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_004",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_004",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_004",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_005",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_005",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_005",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_005",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_005",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_005",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_005",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_005",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_005",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_005",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_006",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_006",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_006",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_006",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_006",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_006",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_006",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_006",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_006",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_006",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_007",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_007",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_007",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_007",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_007",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_007",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_007",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_007",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_007",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_007",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_008",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_008",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_008",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_008",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_008",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_008",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_008",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_008",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_008",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_008",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_009",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_009",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_009",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_009",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_009",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_009",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_009",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_009",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_009",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_009",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_010",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_010",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_010",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_010",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_010",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_010",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_010",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_010",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_010",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_010",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_011",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_011",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_011",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_011",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_011",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_011",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_011",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_011",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_011",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_011",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_012",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_012",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_012",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_012",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_012",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_012",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_012",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_012",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_012",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_012",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_013",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_013",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_013",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_013",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_013",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_013",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_013",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_013",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_013",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_013",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_014",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_014",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_014",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_014",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_014",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_014",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_014",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_014",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_014",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_014",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_002",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_002",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_002",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_002",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_002",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_002",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_002",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_002",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_002",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_002",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_003",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_003",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_003",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_003",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_003",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_003",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_003",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_003",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_003",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_003",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_004",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_004",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_004",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_004",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_004",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_004",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_004",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_004",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_004",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_004",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_005",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_005",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_005",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_005",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_005",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_005",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_005",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_005",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_005",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_005",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_006",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_006",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_006",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_006",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_006",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_006",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_006",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_006",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_006",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_006",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_007",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_007",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_007",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_007",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_007",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_007",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_007",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_007",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_007",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_007",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_008",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_008",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_008",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_008",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_008",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_008",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_008",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_008",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_008",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_008",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_009",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_009",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_009",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_009",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_009",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_009",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_009",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_009",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_009",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_009",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_010",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_010",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_010",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_010",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_010",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_010",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_010",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_010",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_010",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_010",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_011",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_011",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_011",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_011",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_011",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_011",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_011",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_011",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_011",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_011",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_012",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_012",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_012",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_012",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_012",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_012",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_012",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_012",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_012",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_012",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_013",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_013",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_013",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_013",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_013",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_013",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_013",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_013",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_013",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_013",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_014",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_014",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_014",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_014",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_014",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_014",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_014",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_014",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_014",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_014",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    }
+  ]
+}

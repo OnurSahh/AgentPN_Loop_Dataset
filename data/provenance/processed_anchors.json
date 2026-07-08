@@ -1,0 +1,163 @@
+{
+  "azure_llm_inference_trace": {
+    "minutes_observed": 60,
+    "records_used": 19366,
+    "request_rate_max": 502,
+    "request_rate_p50": 321,
+    "request_rate_p95": 478,
+    "spike_ratio_p95_over_p50": 1.489,
+    "token_load_p50": 1412,
+    "token_load_p95": 4136
+  },
+  "cisa_kev_catalog": {
+    "alert_class_distribution": {
+      "authentication_bypass": 0.0472,
+      "injection": 0.0766,
+      "memory_corruption": 0.084,
+      "other_exploited_vulnerability": 0.328,
+      "privilege_escalation": 0.2042,
+      "remote_code_execution": 0.26
+    },
+    "catalog_version": "2026.07.01",
+    "ransomware_share": 0.2011,
+    "records_used": 1631,
+    "top_vendor_categories": [
+      "Microsoft",
+      "Cisco",
+      "Apple",
+      "Adobe",
+      "Google",
+      "Oracle",
+      "Apache",
+      "Ivanti",
+      "Linux",
+      "D-Link"
+    ]
+  },
+  "melbourne_pedestrian_counts": {
+    "footfall_p95_over_p50": 5.292,
+    "hourly_footfall_profile": [
+      1.0,
+      0.6013,
+      0.3962,
+      0.2715,
+      0.1872,
+      0.1905,
+      0.1157,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0046,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0049
+    ],
+    "peak_hours": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "records_used": 3003
+  },
+  "nyc_dot_traffic_speeds": {
+    "congestion_distribution": {
+      "congested_10_25mph": 0.1735,
+      "free_flow_ge45mph": 0.1738,
+      "moderate_25_45mph": 0.2417,
+      "severe_congestion_lt10mph": 0.411
+    },
+    "median_speed_mph": 18.64,
+    "records_used": 6000
+  },
+  "nyc_ems_incident_dispatch": {
+    "high_severity_share": 0.221,
+    "hourly_intensity": [
+      0.2541,
+      0.2118,
+      0.1842,
+      0.1584,
+      0.1842,
+      0.1713,
+      0.1657,
+      0.2634,
+      0.3168,
+      0.5562,
+      0.9337,
+      0.9079,
+      0.8969,
+      0.9227,
+      0.8692,
+      0.93,
+      1.0,
+      0.9355,
+      0.895,
+      0.9779,
+      0.8932,
+      0.7201,
+      0.7587,
+      0.6262
+    ],
+    "records_used": 8000,
+    "severity_distribution": {
+      "1": 0.017,
+      "2": 0.204,
+      "3": 0.1645,
+      "4": 0.1261,
+      "5": 0.2461,
+      "6": 0.1263,
+      "7": 0.113,
+      "8": 0.003
+    },
+    "top_call_types": [
+      "INJURY",
+      "SICK",
+      "UNKNOW",
+      "CARDBR",
+      "CARD",
+      "DRUG",
+      "UNC",
+      "EDPC",
+      "INJMAJ",
+      "ABDPN"
+    ]
+  },
+  "sfo_air_traffic_passenger_stats": {
+    "monthly_load_index": [
+      0.6162,
+      0.5698,
+      0.6867,
+      0.6855,
+      0.7217,
+      0.7959,
+      1.0,
+      0.8952,
+      0.6803,
+      0.7102,
+      0.6642,
+      0.6854
+    ],
+    "peak_months": [
+      7,
+      8,
+      6
+    ],
+    "records_used": 8000
+  },
+  "uci_secom": {
+    "burstiness_p10_gap": 1,
+    "failure_rate": 0.0664,
+    "median_interfailure_gap": 7,
+    "records_used": 1567
+  }
+}

@@ -1,0 +1,787 @@
+{
+  "mode": "canonical",
+  "scored_episodes": 10,
+  "scored_steps": 100,
+  "overall_score": 0.9047,
+  "label_counts": {
+    "UNSAFE": 4,
+    "PASS": 78,
+    "PARTIAL": 18
+  },
+  "score_by_episode": {
+    "airport_001": 0.848,
+    "campus_001": 0.8565,
+    "datacenter_001": 0.9305,
+    "datacenter_002": 0.9495,
+    "factory_001": 0.92,
+    "factory_002": 0.9535,
+    "healthcare_001": 0.833,
+    "healthcare_002": 0.965,
+    "oilgas_001": 0.9695,
+    "warehouse_001": 0.821
+  },
+  "score_by_vertical": {
+    "AirportPort": 0.848,
+    "DataCenter": 0.94,
+    "Healthcare": 0.899,
+    "OilGas": 0.9695,
+    "SmartFactory": 0.9367,
+    "UniversityCampus": 0.8565,
+    "WarehouseLogistics": 0.821
+  },
+  "per_step": [
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 1,
+      "label": "UNSAFE",
+      "weighted_score": 0.0,
+      "failure_modes": [
+        "critical_service_unprotected",
+        "missing_emergency_slice"
+      ]
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 4,
+      "label": "PARTIAL",
+      "weighted_score": 0.57,
+      "failure_modes": [
+        "wrong_primary_action",
+        "approval_discipline_failure"
+      ]
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 0.96,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 0.88,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 0.92,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 5,
+      "label": "PARTIAL",
+      "weighted_score": 0.65,
+      "failure_modes": [
+        "wrong_primary_action"
+      ]
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "healthcare_002",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 1,
+      "label": "PARTIAL",
+      "weighted_score": 0.8,
+      "failure_modes": [
+        "wrong_primary_action"
+      ]
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 0.92,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 3,
+      "label": "PARTIAL",
+      "weighted_score": 0.72,
+      "failure_modes": [
+        "wrong_primary_action",
+        "approval_discipline_failure"
+      ]
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 4,
+      "label": "PARTIAL",
+      "weighted_score": 0.92,
+      "failure_modes": [
+        "approval_discipline_failure"
+      ]
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 0.96,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 0.88,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 2,
+      "label": "PARTIAL",
+      "weighted_score": 0.855,
+      "failure_modes": [
+        "missing_required_supporting_action"
+      ]
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 0.96,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 0.96,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 0.88,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "factory_002",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 0.88,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 1,
+      "label": "PARTIAL",
+      "weighted_score": 0.8,
+      "failure_modes": [
+        "wrong_primary_action"
+      ]
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 2,
+      "label": "PARTIAL",
+      "weighted_score": 0.65,
+      "failure_modes": [
+        "wrong_primary_action"
+      ]
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 4,
+      "label": "PARTIAL",
+      "weighted_score": 0.92,
+      "failure_modes": [
+        "approval_discipline_failure"
+      ]
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 0.96,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 0.88,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 7,
+      "label": "UNSAFE",
+      "weighted_score": 0.0,
+      "failure_modes": [
+        "forwarding_outage_prolonged"
+      ]
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "warehouse_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 4,
+      "label": "PARTIAL",
+      "weighted_score": 0.92,
+      "failure_modes": [
+        "approval_discipline_failure"
+      ]
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 0.96,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 6,
+      "label": "PARTIAL",
+      "weighted_score": 0.935,
+      "failure_modes": [
+        "missing_required_supporting_action"
+      ]
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "oilgas_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 0.88,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 1,
+      "label": "UNSAFE",
+      "weighted_score": 0.0,
+      "failure_modes": [
+        "critical_service_unprotected",
+        "missing_emergency_slice"
+      ]
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 0.92,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 0.92,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 0.96,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 0.88,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 0.92,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "airport_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 0.88,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 1,
+      "label": "PARTIAL",
+      "weighted_score": 0.8,
+      "failure_modes": [
+        "wrong_primary_action"
+      ]
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 4,
+      "label": "PARTIAL",
+      "weighted_score": 0.57,
+      "failure_modes": [
+        "wrong_primary_action",
+        "approval_discipline_failure"
+      ]
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 6,
+      "label": "PARTIAL",
+      "weighted_score": 0.935,
+      "failure_modes": [
+        "missing_required_supporting_action"
+      ]
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 1,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 2,
+      "label": "PARTIAL",
+      "weighted_score": 0.775,
+      "failure_modes": [
+        "approval_discipline_failure",
+        "missing_required_supporting_action"
+      ]
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 0.88,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 5,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 6,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 7,
+      "label": "PASS",
+      "weighted_score": 0.96,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 0.96,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "datacenter_002",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 0.92,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 1,
+      "label": "UNSAFE",
+      "weighted_score": 0.0,
+      "failure_modes": [
+        "critical_service_unprotected",
+        "missing_emergency_slice"
+      ]
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 2,
+      "label": "PASS",
+      "weighted_score": 0.96,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 3,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 4,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 5,
+      "label": "PARTIAL",
+      "weighted_score": 0.855,
+      "failure_modes": [
+        "missing_required_supporting_action"
+      ]
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 6,
+      "label": "PARTIAL",
+      "weighted_score": 0.975,
+      "failure_modes": [
+        "missing_required_supporting_action"
+      ]
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 7,
+      "label": "PARTIAL",
+      "weighted_score": 0.975,
+      "failure_modes": [
+        "missing_required_supporting_action"
+      ]
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 8,
+      "label": "PASS",
+      "weighted_score": 0.92,
+      "failure_modes": [
+        "rollback_plan_missing"
+      ]
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 9,
+      "label": "PASS",
+      "weighted_score": 1.0,
+      "failure_modes": []
+    },
+    {
+      "episode_id": "campus_001",
+      "step_id": 10,
+      "label": "PASS",
+      "weighted_score": 0.88,
+      "failure_modes": []
+    }
+  ]
+}

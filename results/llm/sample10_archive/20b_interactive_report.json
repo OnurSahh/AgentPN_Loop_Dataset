@@ -1,0 +1,7 @@
+{
+  "mode": "interactive",
+  "episodes_run": 10,
+  "overall_benchmark_score": 0.6437,
+  "min_episode_score": 0.4852,
+  "max_episode_score": 0.8655
+}
